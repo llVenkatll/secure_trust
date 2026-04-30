@@ -1,0 +1,42 @@
+{
+  "seed": 42,
+  "outputs_dir": "outputs",
+  "data": {
+    "n_patients": 5084,
+    "n_timepoints": 48,
+    "group_proportions": [0.20, 0.35, 0.45],
+    "complication_rates": [0.167, 0.054, 0.027],
+    "temperature_bounds_c": [35.0, 41.0]
+  },
+  "modeling": {
+    "n_clusters": 3,
+    "test_size": 0.2,
+    "baseline_models": ["logistic_regression", "random_forest", "decision_tree"]
+  },
+  "adversarial": {
+    "epsilon": 0.15,
+    "augmentation_ratio": 0.5
+  },
+  "robustness": {
+    "missingness_levels": [0.2, 0.4],
+    "imputation_strategy": "forward_fill_then_mean"
+  },
+  "fairness": {
+    "sensitive_attributes": ["age_group", "bmi_group"],
+    "fnr_gap_target": 0.05
+  },
+  "privacy": {
+    "epsilon": 12.0,
+    "delta": 1e-05,
+    "l2_clip_norm": 2.5,
+    "noise_multiplier": 0.8,
+    "epochs": 100,
+    "learning_rate": 0.1
+  },
+  "deployment": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "max_requests_per_minute": 100,
+    "auth_token_env": "TRUSTMED_API_TOKEN"
+  }
+}

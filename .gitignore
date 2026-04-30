@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+ENV/
+env/
+
+# Data
+outputs/
+data/
+*.pkl
+*.joblib
+
+# Local notes and generated reports
+*.pdf
+*.pptx
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.cls
+*.sty
+BEFORE_AFTER_SUMMARY.md
+FIXES_APPLIED.md
+IMPROVEMENTS_SUMMARY.md
+INTERACTIVE_DEMO_SUMMARY.md
+MANUAL_TMUX_GUIDE.md
+QUICK_START.md
+SUBMISSION_GUIDE.md
+WEBSITE_DEPLOYMENT_SUMMARY.md
+TrustMed_*.tex
+run_all_tmux.sh
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Website node_modules
+trustmed-website/
+trustmed-website/node_modules/
+trustmed-website/.next/
+trustmed-website/out/
+trustmed-website/.vercel
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

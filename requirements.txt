@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.9
+seaborn>=0.13
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.8
+torch>=2.4
+opacus>=1.5
+xgboost>=2.0
